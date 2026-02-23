@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(head:*)",
+      "WebFetch(domain:www.bitcoinomist.io)",
+      "Bash(echo === $table === $result:*)",
+      "Bash(python3:*)",
+      "Bash(gh api:*)",
+      "Bash(chmod +x:*)",
+      "Bash(for file in output-patterns.md workflows.md; do gh api repos/anthropics/skills/contents/skills/skill-creator/references/$file --jq '.content' | base64 -d > /home/mohammed/cms-explination/.claude/skills/skill-creator/references/$file; done)",
+      "Bash(bash:*)",
+      "Bash(test:*)",
+      "Bash(git init:*)",
+      "Bash(git config:*)",
+      "Bash(git branch:*)"
+    ]
+  }
+}
